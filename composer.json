@@ -2,6 +2,7 @@
     "name": "fed/ss-components-fancybox",
     "type": "ewma-module",
     "description": "ss fancybox component",
+    "license": "MIT",
     "version": "0.2.0",
     "authors": [
         {
