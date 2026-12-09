@@ -2,6 +2,7 @@
     "name": "fed/ss-components-fancybox",
     "type": "ewma-module",
     "description": "ss fancybox component",
+    "version": "0.1.0",
     "authors": [
         {
             "name": "fed",
